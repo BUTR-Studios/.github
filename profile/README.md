@@ -1,1 +1,3 @@
-<img width="2998" height="1038" alt="image" src="https://github.com/user-attachments/assets/38e0bec0-d155-4db3-b5cb-1b165005905f" />
+**This organisation is not affiliated with BUTR OS or BUTR Global** in any way as of August 1st 2026. This organisation **only** contains discontinued **Minecraft-related projects**.
+
+<img width="3333" height="1154" alt="image" src="https://github.com/user-attachments/assets/e61a5f6d-f374-491f-9194-53b4a59e83da" />
